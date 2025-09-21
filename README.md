@@ -1,9 +1,8 @@
 # 👋 Hi, I'm Prasad Kshirsagar  
 
-🎯 **Aspiring Data Scientist | Data Analyst | ML & AI Enthusiast**  
-
-I’m passionate about solving real-world problems using **data, machine learning, and AI**.  
-Currently working on projects in **stock market analysis**, **Alzheimer’s disease detection**, and **AI-powered portfolios**.  
+📊 Data Science & AI Enthusiast | Turning data into insights & innovation  
+Focused on machine learning, deep learning, and real-world applications.  
+Projects include stock market prediction, healthcare AI (Alzheimer’s detection), and intelligent portfolio systems.
 
 ---
 
