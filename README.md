@@ -21,7 +21,6 @@ Currently working on projects in **stock market analysis**, **Alzheimer’s dise
 - 📈 **[Stock Market Analysis](https://stock-market-analysis-4les.onrender.com/)** – Real-time analysis and predictions.  
 - 🧠 **Alzheimer’s Disease Prediction** – Deep Learning (CNN) model deployed with Streamlit.  
 - 🌾 **Rice Price Forecasting in West Bengal** – Prophet model + ML, deployed with Streamlit.  
-- 📊 **Sales Data Analysis Dashboard** – Power BI dashboard with sales insights and forecasting.  
 
 ---
 
